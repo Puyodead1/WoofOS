@@ -25,6 +25,11 @@
   resolved "https://registry.yarnpkg.com/@discordjs/collection/-/collection-0.3.2.tgz#3c271dd8a93dad89b186d330e24dbceaab58424a"
   integrity sha512-dMjLl60b2DMqObbH1MQZKePgWhsNe49XkKBZ0W5Acl5uVV43SN414i2QfZwRI7dXAqIn8pEWD2+XXQFn9KWxqg==
 
+"@discordjs/collection@^2.1.1":
+  version "2.1.1"
+  resolved "https://registry.yarnpkg.com/@discordjs/collection/-/collection-2.1.1.tgz#901917bc538c12b9c3613036d317847baee08cae"
+  integrity sha512-LiSusze9Tc7qF03sLCujF5iZp7K+vRNEDBZ86FT9aQAv3vxMLihUvKvpsCWiQ2DJq1tVckopKm1rxomgNUc9hg==
+
 "@discordjs/form-data@^3.0.1":
   version "3.0.1"
   resolved "https://registry.yarnpkg.com/@discordjs/form-data/-/form-data-3.0.1.tgz#5c9e6be992e2e57d0dfa0e39979a850225fb4697"
@@ -115,7 +120,7 @@
     lexure "^0.17.0"
     tslib "^2.3.1"
 
-"@sapphire/pieces@^3.1.0", "@sapphire/pieces@^3.2.0":
+"@sapphire/pieces@^3.2.0":
   version "3.2.0"
   resolved "https://registry.yarnpkg.com/@sapphire/pieces/-/pieces-3.2.0.tgz#6ce871222d2686b95c12e04b62961897a29bf803"
   integrity sha512-7V7R2ouluY5XBEN73cjwMuKI8O4RsSSH8VY6xzYxbMKBA+LAGo0nPTMZ/XzEgHDopIrbcYKJMVZHpjKHWhniKA==
@@ -123,6 +128,14 @@
     "@discordjs/collection" "^0.3.2"
     "@sapphire/utilities" "^3.1.0"
     tslib "^2.3.1"
+
+"@sapphire/pieces@^5.0.2":
+  version "5.0.2"
+  resolved "https://registry.yarnpkg.com/@sapphire/pieces/-/pieces-5.0.2.tgz#16fcb44aec9d16885e4ab0a3dbe939e819b84bd8"
+  integrity sha512-p1VjNB4FsYDirrJGh/MGnMfG4Qp8zJ9aGYA/e5W0KW+QvAzfKPr71AeZZ0h//UJ/Idq+drKMpVX0MLWo8mnmnQ==
+  dependencies:
+    "@discordjs/collection" "^2.1.1"
+    "@sapphire/utilities" "^4.0.0"
 
 "@sapphire/plugin-api@^3.0.1":
   version "3.1.0"
@@ -209,6 +222,11 @@
   version "3.1.0"
   resolved "https://registry.yarnpkg.com/@sapphire/utilities/-/utilities-3.1.0.tgz#50f18c8ae10535c4fde6b2c68c2a45262c45756f"
   integrity sha512-Vwsd567hZ1LPDh791r4DHwxlO1EzUefjYhNj+kwbliHWK2TVPhMvF5v1eZKtUCgdBmobqa8CBPwCwymHstuj5w==
+
+"@sapphire/utilities@^4.0.0":
+  version "4.0.0"
+  resolved "https://registry.yarnpkg.com/@sapphire/utilities/-/utilities-4.0.0.tgz#1cbe84d856adabb58d07e9c8d834b3e52414dd70"
+  integrity sha512-GBM5Caqiw7amBxwbeuXc6asBAZkiRPexXxjN9zX6jD8glpGTvq5zjnDOzeTsNAWhsRpZOc+KeFoWURbImS2Yww==
 
 "@sindresorhus/is@^4.0.1", "@sindresorhus/is@^4.2.0":
   version "4.2.0"
